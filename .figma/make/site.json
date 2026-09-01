@@ -1,0 +1,10 @@
+{
+  "description": "Manage secure digital tontines effortlessly with a user-friendly mobile app designed for local tontine users, featuring intuitive navigation and real-time updates.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
